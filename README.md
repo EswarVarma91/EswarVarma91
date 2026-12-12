@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=6C63FF&center=true&vCenter=true&width=460&lines=UI+enhancement+track+%E2%80%94+Logray;UI+enhancement+track+%E2%80%94+JOYIZM;Design+systems+%C2%B7+motion+%C2%B7+accessibility;PROEDIT+%E2%80%94+local-first+mobile+video+editor;Home+widgets" alt="Currently shipping Logray and JOYIZM UI enhancements, and building PROEDIT, a local-first mobile video editor, plus home widgets" width="460" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=6C63FF&center=true&vCenter=true&width=460&lines=JOY+logs+%E2%80%94+Google+Cloud+Logging;Flutter+%C2%B7+Cubits+%C2%B7+Material+3;UI+enhancement+track+%E2%80%94+Logray;PROEDIT+%E2%80%94+mobile+video+editor" alt="Currently building JOY logs, a Google Cloud Logging viewer, and PROEDIT, a local-first mobile video editor, plus the Logray UI enhancement track" width="460" />
 
 <br>
 
@@ -22,7 +22,7 @@
 </div>
 
 > [!NOTE]
-> **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. Two tracks are live right now: **Logray** and **JOYIZM**. I'm also building **PROEDIT**, a local-first mobile video editor, and **home widgets**.
+> **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. I'm building **JOY logs**, a Flutter app that reads app logs from Google Cloud Logging, and **PROEDIT**, a local-first mobile video editor. The **Logray** UI enhancement track is still in build.
 
 ---
 
@@ -114,38 +114,49 @@ PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based ed
 
 ---
 
-## 03 · ✨ JOYIZM — UI enhancement track
+## 03 · 🧾 JOY logs — Google Cloud Logging explorer
 
 |  |  |
 |:--|:--|
-| **Status** | ● In build |
-| **Product** | Urban lifestyle membership — sport, wellness, meals, travel |
-| **Scope** | iOS · Android · web, one design language |
-| **Stack** | Next.js web · native apps · design system |
+| **Status** | ● In build — current focus |
+| **Concept** | One app to read, filter and inspect app logs from Google Cloud Logging |
+| **Stack** | Flutter · Cubits · Material 3 |
+| **Platforms** | Android · iPhone · iPad · macOS (no web build) |
 
-- 📱 **One experience across iOS, Android and web** — discover → book → pay → manage membership.
-- 🧩 **Eight verticals in a single app**: events, meals, wellness, shop, deals, travel, activities, games.
-- 🍽️ **Booking and redemption flows** — including the daily featured kitchen.
-- 💳 **JOY Cash wallet** — balance, top-up and spend screens.
-- 🧭 **Guest-first browsing** — see what's on nearby before signing up.
-- 🎟️ **Member rates, trips and partner gym access** surfaced without menu digging.
+App logs collect in Google Cloud Logging. This app puts a clean screen on them, so nobody has to build raw log queries by hand. Sign in, pick a date range and a severity, search, then page through the results and open an entry.
 
-**[🌐 joyizm.com](https://joyizm.com)** · **[App Store](https://apps.apple.com/us/app/joyizm/id1591948916)** · **[Google Play](https://play.google.com/store/apps/details?id=com.rezy360.joyizm)**
+- 🔐 **Sign-in first** — nothing shows before sign-in. Google sign-in on every platform; the Mac app also takes an email and a password. Only people on the access list get in.
+- 🎭 **Three roles** — `admin`, `user_management` and `viewer`. Each role sees only the screens and actions it needs.
+- 🔎 **Search and filters** — cloud and device search, date ranges and severity filters, with numbered pagination.
+- ⚡ **Paging from memory** — one request to Google reads up to 1000 records (the most Google allows). The screen shows a page at a time (default 50) from device memory, so moving pages inside the loaded records makes no new request.
+- 📄 **Entry detail** — open a log entry, read every field, and copy what you need.
+- 👥 **Users screen (Mac)** — add, edit, enable, disable or remove a person, and reset a password. Nobody can remove their own account, and the last admin stays.
+- 📊 **Device analytics (Mac)** — active devices and people, sessions and minutes, average session, platform and OS and version splits, one bar per day, and a searchable device table.
+- 🎨 **Material 3, light and dark** — animated UI, safe-area insets everywhere, plain states while the app loads and when a list is empty.
+- 📱 **Responsive by construction** — one column on a phone, a wider column and two log columns on a tablet or Mac window, and centred sheets.
+
+Concept only. The product screens and the log data stay private.
 
 ---
 
-## 04 · SAP CPI — website I'm working on now
+## 04 · SAP CPI — 90-day learning site
 
 A 90-day learning site for **SAP Integration Suite / Cloud Integration (CPI)** — a self-contained frontend I'm designing and building.
 
 - **What it is:** a day-by-day curriculum (90 days, 10 modules, 47 lessons), ten project dossiers, 300-question bank, 520 interview questions, lesson exams, strict module/mock exams with a 98% gate, domain drills, an iFlow FlowLab simulator, and a single readiness score that weights lessons, labs, quizzes, drills, projects and days.
 - **How it's built:** static HTML, CSS and vanilla ES modules (TypeScript-like tooling through Vite), served from Firebase Hosting.
-- **Accounts and progress:** browser-only as a guest; sign in with Google or email/password to sync progress to Firestore. Signing out returns the browser to a clean 0% guest record while the account copy stays intact — I'm actively working on that guest-vs-account flow here.
+- **Accounts and progress:** browser-only as a guest; sign in with Google or email/password to sync progress to Firestore. Signing out returns the browser to a clean 0% guest record while the account copy stays intact; the guest-vs-account flow is the open part.
 - **Where it lives:** [GitHub repo →](https://github.com/EswarVarma91/sap_cpi) · [Live site →](https://iamsurya.web.app)
 
 ---
 
 ## 05 · Selected repositories
+
+### 🧾 joyizm_gcp_logs — Google Cloud Logging viewer
+
+A Flutter app for Android, iPhone, iPad and macOS that reads app logs from Google Cloud Logging. Search, filter, page, open and copy entries; user management and device analytics on the Mac.
+
+`Dart` · `Flutter` · [View repo →](https://github.com/EswarVarma91/joyizm_gcp_logs)
 
 ### 🏢 e-biz-3.0 — enterprise app platform
 
@@ -180,9 +191,9 @@ flowchart TD
     E --> F[Ship and measure in the wild]
 ```
 
-In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOYIZM, Logray):
+In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOY logs, Logray):
 
-- **State first, not UI first.** Each feature screen owns one small Cubit — loading, loaded, error, or a shaped feature state (for example a timeline cursor + track list + undo stack in PROEDIT, or a placement + filters state in Joyizm). The Cubit holds only what the screen needs; nothing leaks across features.
+- **State first, not UI first.** Each feature screen owns one small Cubit — loading, loaded, error, or a shaped feature state (for example a timeline cursor + track list + undo stack in PROEDIT, or a filters + paged log list state in JOY logs). The Cubit holds only what the screen needs; nothing leaks across features.
 - **Event → state pipeline.** Every user action is an event into the Cubit. In Flutter, `emit` a new state from inside the Cubit handler; in React/TypeScript, a reducer-style state machine (action → next state) keeps the render pure and the flow traceable. Loading, error, empty and "nothing selected" states are first-class, never an afterthought.
 - **Async handling with explicit paths.** One async path per feature: load → success / failure. PROEDIT's proxy and FFmpeg export paths use that same shape — load assets, load the render pipeline, render, then export — with each step a recoverable state. Error states are shaped (what failed, why, retry vs abort), not generic "something went wrong" popups.
 - **Bindings stay shallow.** The Cubit feeds a small formatter / coordinator that the UI reads. Blocs/forms pick up from that state rather than owning it. That keeps the real heavy work — timeline trim math, export graph, video pipeline — in one place and the screen in another.
