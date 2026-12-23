@@ -1,6 +1,5 @@
-
 <!-- ============================================================
-     Profile README — built like a design handoff sheet.
+     Profile README — modern UI profile.
      One column everywhere, so phones and desktops read the same.
      ============================================================ -->
 
@@ -15,25 +14,55 @@
 
 <br>
 
+![Focus](https://img.shields.io/badge/Focus-UI%20systems%20%26%20mobile-6C63FF?style=flat-square)
+![Now](https://img.shields.io/badge/Now-JOY%20logs%20%26%20PROEDIT-00C2A8?style=flat-square)
+![Agent](https://img.shields.io/badge/Agent-Flutter%20Issue%20Fixer-FF6B6B?style=flat-square)
+
+<br><br>
+
 [![Email](https://img.shields.io/badge/Email-varmapanumetcha02%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varmapanumetcha02@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B91%209014832822-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919014832822)
 [![GitHub](https://img.shields.io/badge/GitHub-EswarVarma91-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EswarVarma91)
 
 </div>
 
+---
+
 > [!NOTE]
 > **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. I'm building **JOY logs**, a Flutter app that reads app logs from Google Cloud Logging, and **PROEDIT**, a local-first mobile video editor. I created the **Flutter Issue Fixer** debugging agent. In **JOYIZM** I'm trying to add the **Printful Design Studio**, so people can design and order custom printed products in the app. The **Logray** UI enhancement track is still in build.
 
 ---
 
-## 01 · 🎨 Logray — UI enhancement track
+<h2 align="center">📈 GitHub in numbers</h2>
 
-|  |  |
-|:--|:--|
-| **Status** | ● In build |
-| **Scope** | Existing product screens → one reusable UI layer |
-| **Craft** | Components · tokens · motion · accessibility · responsive |
-| **Stack** | React · TypeScript · Ionic React · Capacitor |
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=EswarVarma91&show_icons=true&hide_border=true&title_color=6C63FF&icon_color=00C2A8&text_color=808080&bg_color=00000000" alt="GitHub stats" width="440" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EswarVarma91&layout=compact&hide_border=true&title_color=6C63FF&text_color=808080&bg_color=00000000&langs_count=8" alt="Top languages" width="380" />
+
+<img src="https://streak-stats.demolab.com/?user=EswarVarma91&hide_border=true&stroke=6C63FF&ring=00C2A8&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub streak" width="440" />
+
+![Profile views](https://komarev.com/ghpvc/?username=EswarVarma91&style=for-the-badge&color=00C2A8&label=profile+views)
+
+</div>
+
+---
+
+<h2 align="center">01 · 🎨 Logray — UI enhancement track</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20build-FFA500?style=flat-square" alt="In build" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+</p>
+
+<p align="center">
+  <b>Existing product screens → one reusable UI layer</b><br>
+  Components · tokens · motion · accessibility · responsive
+</p>
 
 Logray's interface grew feature by feature, so the job is consolidation: one component per job, one spacing and type scale, screens that behave the same at 360px and at 1440px. The product screens stay private — the approach doesn't.
 
@@ -80,14 +109,20 @@ Logray's interface grew feature by feature, so the job is consolidation: one com
 
 ---
 
-## 02 · PROEDIT — local-first mobile video editor
+<h2 align="center">02 · PROEDIT — local-first mobile video editor</h2>
 
-|  |  |
-|:--|:--|
-| **Status** | ● In build |
-| **Project** | PROEDIT — Edit. Grade. Export. |
-| **Platforms** | iOS 15+ and Android 7.0+ (minSdk 24) |
-| **Stack** | Flutter · Cubits only · FFmpeg · SQLite |
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20build-FFA500?style=flat-square" alt="In build" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Cubits-6C63FF?style=flat-square" alt="Cubits" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
+
+<p align="center">
+  <b>PROEDIT — Edit. Grade. Export.</b><br>
+  iOS 15+ · Android 7.0+ (minSdk 24)
+</p>
 
 PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based editing workflow with a single-pass FFmpeg export graph, so scrubbing stays smooth on a phone while the final render always uses the original camera files.
 
@@ -110,18 +145,25 @@ PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based ed
 | Sharing | Save to Photos, share sheet, or keep the file in the app export folder |
 | Ads | Master toggle off by default, banners only on Gallery/Settings, one interstitial only after a successful export |
 
-[🌐 GitHub repo →](https://github.com/EswarVarma91/video_editor)
+<p align="center">
+  <a href="https://github.com/EswarVarma91/video_editor"><img src="https://img.shields.io/badge/View%20repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open the PROEDIT repository" /></a>
+</p>
 
 ---
 
-## 03 · 🧾 JOY logs — Google Cloud Logging explorer
+<h2 align="center">03 · 🧾 JOY logs — Google Cloud Logging explorer</h2>
 
-|  |  |
-|:--|:--|
-| **Status** | ● In build — current focus |
-| **Concept** | One app to read, filter and inspect app logs from Google Cloud Logging |
-| **Stack** | Flutter · Cubits · Material 3 |
-| **Platforms** | Android · iPhone · iPad · macOS (no web build) |
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20build%20%C2%B7%20current%20focus-00C2A8?style=flat-square" alt="In build — current focus" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Cubits-6C63FF?style=flat-square" alt="Cubits" />
+  <img src="https://img.shields.io/badge/Material%203-3DDC84?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
+</p>
+
+<p align="center">
+  <b>One app to read, filter and inspect app logs from Google Cloud Logging</b><br>
+  Android · iPhone · iPad · macOS (no web build)
+</p>
 
 App logs collect in Google Cloud Logging. This app puts a clean screen on them, so nobody has to build raw log queries by hand. Sign in, pick a date range and a severity, search, then page through the results and open an entry.
 
@@ -139,25 +181,33 @@ Concept only. The product screens and the log data stay private.
 
 ---
 
-## 04 · SAP CPI — 90-day learning site
+<h2 align="center">04 · SAP CPI — 90-day learning site</h2>
 
 A 90-day learning site for **SAP Integration Suite / Cloud Integration (CPI)** — a self-contained frontend I'm designing and building.
 
 - **What it is:** a day-by-day curriculum (90 days, 10 modules, 47 lessons), ten project dossiers, 300-question bank, 520 interview questions, lesson exams, strict module/mock exams with a 98% gate, domain drills, an iFlow FlowLab simulator, and a single readiness score that weights lessons, labs, quizzes, drills, projects and days.
 - **How it's built:** static HTML, CSS and vanilla ES modules (TypeScript-like tooling through Vite), served from Firebase Hosting.
 - **Accounts and progress:** browser-only as a guest; sign in with Google or email/password to sync progress to Firestore. Signing out returns the browser to a clean 0% guest record while the account copy stays intact; the guest-vs-account flow is the open part.
-- **Where it lives:** [GitHub repo →](https://github.com/EswarVarma91/sap_cpi) · [Live site →](https://iamsurya.web.app)
+
+<p align="center">
+  <a href="https://github.com/EswarVarma91/sap_cpi"><img src="https://img.shields.io/badge/View%20repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open the SAP CPI repository" /></a>
+  <a href="https://iamsurya.web.app"><img src="https://img.shields.io/badge/Live%20site-00C2A8?style=for-the-badge&logo=firebase&logoColor=white" alt="Open the live site" /></a>
+</p>
 
 ---
 
-## 05 · 🐞 Flutter Issue Fixer — debugging agent
+<h2 align="center">05 · 🐞 Flutter Issue Fixer — debugging agent</h2>
 
-|  |  |
-|:--|:--|
-| **Status** | ● Ready to use |
-| **What it is** | An agent skill I created that fixes Flutter bugs |
-| **Scope** | UI bugs and business-logic bugs |
-| **Checks** | `flutter analyze` · `flutter test` |
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Ready%20to%20use-00C2A8?style=flat-square" alt="Ready to use" />
+  <img src="https://img.shields.io/badge/Checks-flutter%20analyze-02569B?style=flat-square&logo=flutter&logoColor=white" alt="flutter analyze" />
+  <img src="https://img.shields.io/badge/Checks-flutter%20test-02569B?style=flat-square&logo=flutter&logoColor=white" alt="flutter test" />
+</p>
+
+<p align="center">
+  <b>An agent skill I created that fixes Flutter bugs</b><br>
+  UI bugs and business-logic bugs
+</p>
 
 Flutter Issue Fixer is an AI coding agent skill I built. You give it a Flutter bug report or a GitHub issue. It reads the project, finds the cause, and makes the smallest correct fix. It follows the project's own architecture, so the fix goes in the right layer.
 
@@ -168,14 +218,13 @@ Flutter Issue Fixer is an AI coding agent skill I built. You give it a Flutter b
 
 ---
 
-## 06 · 🖨️ JOYIZM — Printful Design Studio
+<h2 align="center">06 · 🖨️ JOYIZM — Printful Design Studio</h2>
 
-|  |  |
-|:--|:--|
-| **Status** | ● In progress — trying it out |
-| **Work** | Embed the Printful Design Studio in JOYIZM |
-| **Goal** | Design a custom print-on-demand product and order it without leaving JOYIZM |
-| **Stack** | Printful Embedded Design Studio · Printful API |
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20progress%20%C2%B7%20trying%20it%20out-FFA500?style=flat-square" alt="In progress — trying it out" />
+  <img src="https://img.shields.io/badge/Printful-Embedded%20Design%20Studio-6C63FF?style=flat-square" alt="Printful Embedded Design Studio" />
+  <img src="https://img.shields.io/badge/API-Printful-00C2A8?style=flat-square" alt="Printful API" />
+</p>
 
 I'm trying to implement the Printful Design Studio in JOYIZM. The idea: a person picks a product, adds art or text, previews a mockup, and places an order in the same place. Printful then makes and ships the product only when someone orders it.
 
@@ -186,37 +235,39 @@ I'm trying to implement the Printful Design Studio in JOYIZM. The idea: a person
 
 ---
 
-## 07 · Selected repositories
+<h2 align="center">07 · Selected repositories</h2>
 
 ### 🧾 joyizm_gcp_logs — Google Cloud Logging viewer
 
 A Flutter app for Android, iPhone, iPad and macOS that reads app logs from Google Cloud Logging. Search, filter, page, open and copy entries; user management and device analytics on the Mac.
 
-`Dart` · `Flutter` · [View repo →](https://github.com/EswarVarma91/joyizm_gcp_logs)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · **[View repo →](https://github.com/EswarVarma91/joyizm_gcp_logs)**
 
 ### 🏢 e-biz-3.0 — enterprise app platform
 
 HRMS, CRM, travel and hotel modules with live location tracking in one mobile app, shipped in versioned releases with a running changelog.
 
-`Dart` · `Flutter` · [View repo →](https://github.com/EswarVarma91/e-biz-3.0)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · **[View repo →](https://github.com/EswarVarma91/e-biz-3.0)**
 
 ### 🫁 ventilator — medical device app
 
 Flutter app built with Zyna MedTech for a Covid-19 ventilator product.
 
-`Dart` · `Flutter` · [View repo →](https://github.com/EswarVarma91/ventilator)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · **[View repo →](https://github.com/EswarVarma91/ventilator)**
 
 ### 🧪 flutter_training — practice project
 
 Scratch space for Flutter experiments and UI exercises.
 
-[View repo →](https://github.com/EswarVarma91/flutter_training)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · **[View repo →](https://github.com/EswarVarma91/flutter_training)**
 
-**[All repositories →](https://github.com/EswarVarma91?tab=repositories)**
+<p align="center">
+  <a href="https://github.com/EswarVarma91?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open all repositories" /></a>
+</p>
 
 ---
 
-## 08 · How a screen gets shipped
+<h2 align="center">08 · How a screen gets shipped</h2>
 
 ```mermaid
 flowchart TD
@@ -241,13 +292,17 @@ In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOY logs, Logray):
 
 ---
 
-## 09 · Contact
+<h2 align="center">09 · Contact</h2>
+
+<div align="center">
 
 |  |  |
 |:--|:--|
 | 📧 **Email** | [varmapanumetcha02@gmail.com](mailto:varmapanumetcha02@gmail.com) |
 | 📱 **Phone / WhatsApp** | [+91 9014832822](tel:+919014832822) · [Message on WhatsApp](https://wa.me/919014832822) |
 | 💻 **GitHub** | [@EswarVarma91](https://github.com/EswarVarma91) |
+
+</div>
 
 <!-- Add your LinkedIn and it goes straight into the badge row above:
 
@@ -259,7 +314,9 @@ and as a row in the contact table:
 
 -->
 
-**Open to conversations about frontend architecture, design systems and mobile UI.**
+<p align="center">
+  <b>Open to conversations about frontend architecture, design systems and mobile UI.</b>
+</p>
 
 ---
 
@@ -289,25 +346,6 @@ and as a row in the contact table:
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>📊 GitHub in numbers</b> — tap to expand</summary>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=EswarVarma91&show_icons=true&hide_border=true&title_color=6C63FF&icon_color=00C2A8&text_color=808080&bg_color=00000000" alt="GitHub stats" width="440" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EswarVarma91&layout=compact&hide_border=true&title_color=6C63FF&text_color=808080&bg_color=00000000&langs_count=8" alt="Top languages" width="380" />
-
-<img src="https://streak-stats.demolab.com/?user=EswarVarma91&hide_border=true&stroke=6C63FF&ring=00C2A8&fire=FF6B6B&currStreakLabel=6C63FF" alt="GitHub streak" width="440" />
-
-![Profile views](https://komarev.com/ghpvc/?username=EswarVarma91&style=flat-square&color=00C2A8&label=profile+views)
-
-</div>
 
 </details>
 
