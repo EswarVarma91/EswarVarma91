@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=6C63FF&center=true&vCenter=true&width=460&lines=JOY+logs+%E2%80%94+Google+Cloud+Logging;Flutter+%C2%B7+Cubits+%C2%B7+Material+3;UI+enhancement+track+%E2%80%94+Logray;PROEDIT+%E2%80%94+mobile+video+editor" alt="Currently building JOY logs, a Google Cloud Logging viewer, and PROEDIT, a local-first mobile video editor, plus the Logray UI enhancement track" width="460" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=6C63FF&center=true&vCenter=true&width=460&lines=JOY+logs+%E2%80%94+Google+Cloud+Logging;Flutter+%C2%B7+Cubits+%C2%B7+Material+3;Printful+Design+Studio+%E2%80%94+in+JOYIZM;Flutter+Issue+Fixer+%E2%80%94+debugging+agent;UI+enhancement+track+%E2%80%94+Logray;PROEDIT+%E2%80%94+mobile+video+editor" alt="Currently building JOY logs, a Google Cloud Logging viewer, PROEDIT, a local-first mobile video editor, the Printful Design Studio work in JOYIZM, the Flutter Issue Fixer debugging agent, and the Logray UI enhancement track" width="460" />
 
 <br>
 
@@ -22,7 +22,7 @@
 </div>
 
 > [!NOTE]
-> **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. I'm building **JOY logs**, a Flutter app that reads app logs from Google Cloud Logging, and **PROEDIT**, a local-first mobile video editor. The **Logray** UI enhancement track is still in build.
+> **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. I'm building **JOY logs**, a Flutter app that reads app logs from Google Cloud Logging, and **PROEDIT**, a local-first mobile video editor. I created the **Flutter Issue Fixer** debugging agent. In **JOYIZM** I'm trying to add the **Printful Design Studio**, so people can design and order custom printed products in the app. The **Logray** UI enhancement track is still in build.
 
 ---
 
@@ -150,7 +150,43 @@ A 90-day learning site for **SAP Integration Suite / Cloud Integration (CPI)** �
 
 ---
 
-## 05 · Selected repositories
+## 05 · 🐞 Flutter Issue Fixer — debugging agent
+
+|  |  |
+|:--|:--|
+| **Status** | ● Ready to use |
+| **What it is** | An agent skill I created that fixes Flutter bugs |
+| **Scope** | UI bugs and business-logic bugs |
+| **Checks** | `flutter analyze` · `flutter test` |
+
+Flutter Issue Fixer is an AI coding agent skill I built. You give it a Flutter bug report or a GitHub issue. It reads the project, finds the cause, and makes the smallest correct fix. It follows the project's own architecture, so the fix goes in the right layer.
+
+- 🧭 **Architecture first** — it reads `ARCHITECTURE.md`, `pubspec.yaml` and the `lib/` and `test/` trees before any edit.
+- 🔍 **Find the root cause** — it traces the bug from the screen down to the data layer. It fixes the cause, not the symptom.
+- 🧱 **Smallest fix, right layer** — business logic stays out of widgets. Unrelated code is left alone.
+- ✅ **Verify before done** — it runs `flutter analyze` and `flutter test`, and it does not claim a fix without running them.
+
+---
+
+## 06 · 🖨️ JOYIZM — Printful Design Studio
+
+|  |  |
+|:--|:--|
+| **Status** | ● In progress — trying it out |
+| **Work** | Embed the Printful Design Studio in JOYIZM |
+| **Goal** | Design a custom print-on-demand product and order it without leaving JOYIZM |
+| **Stack** | Printful Embedded Design Studio · Printful API |
+
+I'm trying to implement the Printful Design Studio in JOYIZM. The idea: a person picks a product, adds art or text, previews a mockup, and places an order in the same place. Printful then makes and ships the product only when someone orders it.
+
+- 🧩 **Embedded studio** — the page loads the Printful studio script and starts one editor instance.
+- 🔐 **Printful API** — a registered app and an API token give access to the catalog and the design tools.
+- 🖼️ **Designs and mockups** — the app reads the saved designs and the generated product images.
+- 📦 **Orders** — an order can be placed from a saved design template through the Printful API.
+
+---
+
+## 07 · Selected repositories
 
 ### 🧾 joyizm_gcp_logs — Google Cloud Logging viewer
 
@@ -180,7 +216,7 @@ Scratch space for Flutter experiments and UI exercises.
 
 ---
 
-## 06 · How a screen gets shipped
+## 08 · How a screen gets shipped
 
 ```mermaid
 flowchart TD
@@ -205,7 +241,7 @@ In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOY logs, Logray):
 
 ---
 
-## 07 · Contact
+## 09 · Contact
 
 |  |  |
 |:--|:--|
