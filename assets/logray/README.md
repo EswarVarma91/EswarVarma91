@@ -1,17 +1,18 @@
 # Logray screenshots
 
-Drop the image files here, then uncomment the gallery block in the root
-`README.md` (under section `01 · Logray`). Nothing else needs changing.
+The gallery block in the root `README.md` (under section `01 · Logray`) now shows
+two images from this folder. Both are illustrative mockups, not real product
+screens. Replace them with real, redacted screens when you can share them.
 
-## Naming
-
-Use the names the README already expects:
+## Files
 
 | File | Shows |
 |:--|:--|
-| `01-before.png` | A screen before the UI work |
-| `02-after.png` | The same screen after |
-| `03-components.png` | Component library / design tokens, if you can share it |
+| `01-before.jpg` | A screen before the UI work (currently a mockup) |
+| `02-after.jpg` | The same screen after (currently a mockup) |
+
+Keep the same file names when you replace them, and update the captions in
+`README.md` to match what each screen actually shows.
 
 ## Before you publish
 
@@ -22,8 +23,5 @@ Use the names the README already expects:
   bookmarks or notification popups.
 - **Trim the file size**: aim for under ~300 KB per image and a width around
   900–1200 px. Large PNGs are the main reason a profile README loads slowly.
-- Prefer `.png` for UI screenshots, `.webp` if you need smaller files.
-
-If you would rather not commit the images to this repo, upload them
-somewhere public (e.g. an image host or a release asset) and replace the
-paths in the README with those URLs instead.
+- Prefer `.png` for UI screenshots. Save as `.jpg` or `.webp` if you need
+  smaller files, then update the file names in `README.md`.

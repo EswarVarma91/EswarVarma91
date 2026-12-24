@@ -29,8 +29,12 @@
 
 ---
 
-> [!NOTE]
-> **Open handoff.** I take product screens that grew screen by screen and turn them into one consistent, reusable UI layer — shared components, honest states, motion that explains itself. I'm building **JOY logs**, a Flutter app that reads app logs from Google Cloud Logging, and **PROEDIT**, a local-first mobile video editor. I created the **Flutter Issue Fixer** debugging agent. In **JOYIZM** I'm trying to add the **Printful Design Studio**, so people can design and order custom printed products in the app. The **Logray** UI enhancement track is still in build.
+<p align="center">
+  <b>I'm Eswar Varma Panumetcha, a frontend and mobile engineer.</b><br>
+  I build Flutter apps. I turn rough product screens into one clear, reusable UI layer: shared components, honest states, and motion that explains itself.<br>
+  Right now I'm building <b>JOY logs</b> and <b>PROEDIT</b>. I also made the <b>Flutter Issue Fixer</b> agent.<br>
+  I want to work on UI systems and mobile apps with a team that cares about the details. Open to roles and good problems.
+</p>
 
 ---
 
@@ -81,32 +85,21 @@ Logray's interface grew feature by feature, so the job is consolidation: one com
 - ♿ **Accessibility as a pass, not a hope** — contrast, focus order, keyboard paths and screen-reader labels verified.
 - 📱 **Responsive by construction** — the same screen and the same logic from phone to desktop.
 
-<!-- ============================================================
-     Logray screenshot gallery — BLOCKED ON IMAGES.
-     Add files to assets/logray/ (see the README in that folder), then
-     delete the three comment lines below to publish the gallery.
-     Replace the captions with what each screen actually shows.
-     ============================================================
-
 <p align="center">
-  <img src="assets/logray/01-before.png" alt="Logray screen before the UI enhancement work" width="480">
+  <img src="assets/logray/01-before.jpg" alt="Logray screen before the UI enhancement work" width="480">
   <br>
   <sub><b>Before</b> — screens styled one at a time</sub>
 </p>
 
 <p align="center">
-  <img src="assets/logray/02-after.png" alt="The same Logray screen after the UI enhancement work" width="480">
+  <img src="assets/logray/02-after.jpg" alt="The same Logray screen after the UI enhancement work" width="480">
   <br>
   <sub><b>After</b> — shared components, token-based spacing, real loading states</sub>
 </p>
 
 <p align="center">
-  <img src="assets/logray/03-components.png" alt="Logray component library and design tokens" width="480">
-  <br>
-  <sub><b>System</b> — the component layer the screens are built from</sub>
+  <sub>Illustrative mockups — the product screens stay private</sub>
 </p>
-
--->
 
 ---
 
@@ -126,6 +119,12 @@ Logray's interface grew feature by feature, so the job is consolidation: one com
 </p>
 
 PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based editing workflow with a single-pass FFmpeg export graph, so scrubbing stays smooth on a phone while the final render always uses the original camera files.
+
+<p align="center">
+  <img src="assets/proedit/preview.jpg" alt="PROEDIT preview: video preview, timeline with clip strip and waveform, playhead, and Export button" width="280">
+  <br>
+  <sub>Preview — timeline, proxy editing, single-pass export</sub>
+</p>
 
 | Area | What you get |
 |:--|:--|
@@ -147,7 +146,7 @@ PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based ed
 | Ads | Master toggle off by default, banners only on Gallery/Settings, one interstitial only after a successful export |
 
 <p align="center">
-  <a href="https://github.com/EswarVarma91/video_editor"><img src="https://img.shields.io/badge/View%20repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open the PROEDIT repository" /></a>
+  <img src="https://img.shields.io/badge/Private%20repo-demo%20on%20request-555555?style=for-the-badge&logo=github&logoColor=white" alt="Private repository, demo on request" />
 </p>
 
 ---
@@ -167,6 +166,12 @@ PROEDIT is a complete, local-first mobile video editor. It uses a proxy-based ed
 </p>
 
 App logs collect in Google Cloud Logging. This app puts a clean screen on them, so nobody has to build raw log queries by hand. Sign in, pick a date range and a severity, search, then page through the results and open an entry.
+
+<p align="center">
+  <img src="assets/joylogs/preview.jpg" alt="JOY logs preview: dark log list with severity pills, search field and filter chips" width="280">
+  <br>
+  <sub>Preview — search, severity filters, paged entries</sub>
+</p>
 
 - 🔐 **Sign-in first** — nothing shows before sign-in. Google sign-in on every platform; the Mac app also takes an email and a password. Only people on the access list get in.
 - 🎭 **Three roles** — `admin`, `user_management` and `viewer`. Each role sees only the screens and actions it needs.
@@ -190,8 +195,10 @@ A 90-day learning site for **SAP Integration Suite / Cloud Integration (CPI)** �
 - **How it's built:** static HTML, CSS and vanilla ES modules (TypeScript-like tooling through Vite), served from Firebase Hosting.
 - **Accounts and progress:** browser-only as a guest; sign in with Google or email/password to sync progress to Firestore. Signing out returns the browser to a clean 0% guest record while the account copy stays intact; the guest-vs-account flow is the open part.
 
+**Try it live:** [CPI Sprint — SAP Integration Suite in 90 days](https://iamsurya.web.app). It opens as a guest, so no sign-in is needed to look around.
+
 <p align="center">
-  <a href="https://github.com/EswarVarma91/sap_cpi"><img src="https://img.shields.io/badge/View%20repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open the SAP CPI repository" /></a>
+  <img src="https://img.shields.io/badge/Private%20repo-demo%20on%20request-555555?style=for-the-badge&logo=github&logoColor=white" alt="Private repository, demo on request" />
   <a href="https://iamsurya.web.app"><img src="https://img.shields.io/badge/Live%20site-00C2A8?style=for-the-badge&logo=firebase&logoColor=white" alt="Open the live site" /></a>
 </p>
 
@@ -216,6 +223,14 @@ Flutter Issue Fixer is an AI coding agent skill I built. You give it a Flutter b
 - 🔍 **Find the root cause** — it traces the bug from the screen down to the data layer. It fixes the cause, not the symptom.
 - 🧱 **Smallest fix, right layer** — business logic stays out of widgets. Unrelated code is left alone.
 - ✅ **Verify before done** — it runs `flutter analyze` and `flutter test`, and it does not claim a fix without running them.
+
+<p align="center">
+  <a href="docs/flutter-issue-fixer.md"><img src="https://img.shields.io/badge/Read%20the%20write--up-181717?style=for-the-badge&logo=github&logoColor=white" alt="Read the Flutter Issue Fixer write-up, with a sample fix report" /></a>
+</p>
+
+<p align="center">
+  <sub>Short write-up: how it works, the rules it follows, and a sample fix report</sub>
+</p>
 
 ---
 
@@ -242,7 +257,7 @@ I'm trying to implement the Printful Design Studio in JOYIZM. The idea: a person
 
 A Flutter app for Android, iPhone, iPad and macOS that reads app logs from Google Cloud Logging. Search, filter, page, open and copy entries; user management and device analytics on the Mac.
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · **[View repo →](https://github.com/EswarVarma91/joyizm_gcp_logs)**
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) · ![Private](https://img.shields.io/badge/Private%20repo-demo%20on%20request-555555?style=flat-square&logo=github&logoColor=white)
 
 ### 🏢 e-biz-3.0 — enterprise app platform
 
@@ -279,6 +294,9 @@ flowchart TD
     E --> F[Ship and measure in the wild]
 ```
 
+<details>
+<summary><b>In plain BLoC / Cubit terms — how I apply this (6 notes)</b></summary>
+
 In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOY logs, Logray):
 
 - **State first, not UI first.** Each feature screen owns one small Cubit — loading, loaded, error, or a shaped feature state (for example a timeline cursor + track list + undo stack in PROEDIT, or a filters + paged log list state in JOY logs). The Cubit holds only what the screen needs; nothing leaks across features.
@@ -287,6 +305,8 @@ In plain BLoC / Cubit terms for this profile's apps (PROEDIT, JOY logs, Logray):
 - **Bindings stay shallow.** The Cubit feeds a small formatter / coordinator that the UI reads. Blocs/forms pick up from that state rather than owning it. That keeps the real heavy work — timeline trim math, export graph, video pipeline — in one place and the screen in another.
 - **Undo/redo as state history.** In PROEDIT, a timeline change is just another Cubit state entry; undo/redo is walking that stack with the same feature state shape, so there is no separate mental model for "editing" vs "undoing".
 - **Verifiable before and after.** Each shipped screen keeps a before/after checklist (token scale, ≥44px targets, clear focus, honest empty/error, phone → desktop parity) and a tiny checklist I run in the app itself: load → loaded/error, no jank when the heavy bit runs, accessibility labels on every interactive thing.
+
+</details>
 
 > [!TIP]
 > **My rule of thumb:** if a second screen needs the same block, it becomes a component before it gets built twice. Design debt compounds faster than technical debt.
